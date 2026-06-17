@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@components/*": ["src/components/*"],
+      "db": ["src/db/index.ts"],
+      "@api/*": ["src/api/*"]
+    }
+  }
+}
